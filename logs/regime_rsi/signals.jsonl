@@ -14996,3 +14996,8 @@
 {"timestamp": "2026-12-05T20:05:09.434710+00:00", "symbol": "SOLUSDT", "result": "NO_SIGNAL"}
 {"timestamp": "2026-12-05T20:05:10.081575+00:00", "symbol": "BNBUSDT", "result": "NO_SIGNAL"}
 {"timestamp": "2026-12-05T20:05:10.777473+00:00", "symbol": "XRPUSDT", "result": "NO_SIGNAL"}
+{"timestamp": "2026-12-06T01:36:54.729522+00:00", "symbol": "BTCUSDT", "result": "NO_SIGNAL"}
+{"timestamp": "2026-12-06T01:36:55.417061+00:00", "symbol": "ETHUSDT", "result": "NO_SIGNAL"}
+{"timestamp": "2026-12-06T01:36:56.086256+00:00", "symbol": "SOLUSDT", "result": "NO_SIGNAL"}
+{"timestamp": "2026-12-06T01:36:56.772540+00:00", "symbol": "BNBUSDT", "result": "NO_SIGNAL"}
+{"timestamp": "2026-12-06T01:36:57.468263+00:00", "symbol": "XRPUSDT", "result": "NO_SIGNAL"}

@@ -15021,3 +15021,8 @@
 {"timestamp": "2026-12-07T09:42:34.186655+00:00", "symbol": "SOLUSDT", "result": "SIGNAL", "direction": "SHORT", "entry": 62.91, "sl": 67.18571428571428, "tp": 54.35857142857142}
 {"timestamp": "2026-12-07T09:42:36.131075+00:00", "symbol": "BNBUSDT", "result": "NO_SIGNAL"}
 {"timestamp": "2026-12-07T09:42:36.651268+00:00", "symbol": "XRPUSDT", "result": "SIGNAL", "direction": "SHORT", "entry": 0.8114, "sl": 0.8643142857142857, "tp": 0.7055714285714285}
+{"timestamp": "2026-12-07T23:40:33.786004+00:00", "symbol": "BTCUSDT", "result": "SIGNAL", "direction": "SHORT", "entry": 47769.16, "sl": 50955.14571428572, "tp": 41397.18857142858}
+{"timestamp": "2026-12-07T23:40:34.509775+00:00", "symbol": "ETHUSDT", "result": "SIGNAL", "direction": "SHORT", "entry": 1453.83, "sl": 1547.3728571428571, "tp": 1266.7442857142858}
+{"timestamp": "2026-12-07T23:40:34.984911+00:00", "symbol": "SOLUSDT", "result": "SKIP_IN_POSITION"}
+{"timestamp": "2026-12-07T23:40:35.191702+00:00", "symbol": "BNBUSDT", "result": "SIGNAL", "direction": "SHORT", "entry": 452.48, "sl": 477.58285714285716, "tp": 402.2742857142858}
+{"timestamp": "2026-12-07T23:40:35.681763+00:00", "symbol": "XRPUSDT", "result": "SKIP_IN_POSITION"}

@@ -7,14 +7,6 @@
     "candle_time": "2026-12-04T19:59:59.999000+00:00",
     "risk_usd": 500
   },
-  "ETHUSDT": {
-    "direction": "SHORT",
-    "entry": 1321.58,
-    "sl": 1422.4032142857143,
-    "tp": 1160.262857142857,
-    "candle_time": "2026-12-16T15:59:59.999000+00:00",
-    "risk_usd": 500
-  },
   "SOLUSDT": {
     "direction": "SHORT",
     "entry": 53.91,

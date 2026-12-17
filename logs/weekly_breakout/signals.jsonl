@@ -9772,3 +9772,6 @@
 {"timestamp": "2026-12-17T03:05:32.468000+00:00", "symbol": "BTCUSDT", "result": "SKIP_IN_POSITION"}
 {"timestamp": "2026-12-17T03:05:32.468094+00:00", "symbol": "ETHUSDT", "result": "SKIP_IN_POSITION"}
 {"timestamp": "2026-12-17T03:05:32.468129+00:00", "symbol": "SOLUSDT", "result": "SKIP_IN_POSITION"}
+{"timestamp": "2026-12-17T10:50:44.112776+00:00", "symbol": "BTCUSDT", "result": "SKIP_IN_POSITION"}
+{"timestamp": "2026-12-17T10:50:44.860747+00:00", "symbol": "ETHUSDT", "result": "NO_SIGNAL"}
+{"timestamp": "2026-12-17T10:50:44.860880+00:00", "symbol": "SOLUSDT", "result": "SKIP_IN_POSITION"}

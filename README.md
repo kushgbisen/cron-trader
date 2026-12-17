@@ -11,13 +11,13 @@ Strategy-agnostic paper trading engine powered by GitHub Actions.
 <!-- LEADERBOARD_START -->
 | Strategy | Trades | Wins | Win% | P&L | Max DD | Status |
 |----------|--------|------|------|-----|--------|--------|
-| h4_breakout_ensemble | 116 | 50 | 43% | $+7148 | 8.7% | 🟢 +$7148 |
-| weekly_breakout | 115 | 55 | 48% | $+14000 | 7.7% | 🟢 +$14000 |
+| h4_breakout_ensemble | 118 | 50 | 42% | $+6148 | 8.7% | 🟢 +$6148 |
+| weekly_breakout | 116 | 55 | 47% | $+13500 | 7.7% | 🟢 +$13500 |
 | vol_squeeze_sol | 0 | 0 | -% | $+0 | 0.0% | 📊 1 open |
 | btc_leadlag_eth | 0 | 0 | -% | $+0 | 0.0% | 📊 1 open |
 | regime_rsi | 178 | 93 | 52% | $+18759 | 6.1% | 🟢 +$18759 |
 
-*Last updated: 2026-12-17 10:50 UTC*
+*Last updated: 2026-12-17 17:07 UTC*
 <!-- LEADERBOARD_END -->
 
 ---

@@ -15,9 +15,9 @@ Strategy-agnostic paper trading engine powered by GitHub Actions.
 | weekly_breakout | 116 | 55 | 47% | $+13500 | 7.7% | 🟢 +$13500 |
 | vol_squeeze_sol | 0 | 0 | -% | $+0 | 0.0% | 📊 1 open |
 | btc_leadlag_eth | 0 | 0 | -% | $+0 | 0.0% | 📊 1 open |
-| regime_rsi | 180 | 93 | 52% | $+17759 | 6.1% | 🟢 +$17759 |
+| regime_rsi | 183 | 93 | 51% | $+17369 | 6.1% | 🟢 +$17369 |
 
-*Last updated: 2026-12-20 19:08 UTC*
+*Last updated: 2026-12-20 23:11 UTC*
 <!-- LEADERBOARD_END -->
 
 ---

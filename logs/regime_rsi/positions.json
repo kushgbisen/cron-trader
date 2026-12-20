@@ -1,28 +1,4 @@
 {
-  "BTCUSDT": {
-    "direction": "SHORT",
-    "entry": 45644.22,
-    "sl": 47751.04714285715,
-    "tp": 41430.565714285716,
-    "candle_time": "2026-12-18T23:59:59.999000+00:00",
-    "risk_usd": 500
-  },
-  "ETHUSDT": {
-    "direction": "SHORT",
-    "entry": 1516.02,
-    "sl": 1598.5685714285717,
-    "tp": 1350.9228571428569,
-    "candle_time": "2026-12-18T23:59:59.999000+00:00",
-    "risk_usd": 500
-  },
-  "XRPUSDT": {
-    "direction": "SHORT",
-    "entry": 0.7708,
-    "sl": 0.8038714285714286,
-    "tp": 0.7046571428571429,
-    "candle_time": "2026-12-18T23:59:59.999000+00:00",
-    "risk_usd": 500
-  },
   "SOLUSDT": {
     "direction": "SHORT",
     "entry": 59.99,

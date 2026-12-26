@@ -9883,3 +9883,6 @@
 {"timestamp": "2026-12-25T23:46:28.033744+00:00", "symbol": "BTCUSDT", "result": "SKIP_IN_POSITION"}
 {"timestamp": "2026-12-25T23:46:28.033832+00:00", "symbol": "ETHUSDT", "result": "SKIP_IN_POSITION"}
 {"timestamp": "2026-12-25T23:46:28.632471+00:00", "symbol": "SOLUSDT", "result": "NO_SIGNAL"}
+{"timestamp": "2026-12-26T05:10:14.090055+00:00", "symbol": "BTCUSDT", "result": "SKIP_IN_POSITION"}
+{"timestamp": "2026-12-26T05:10:14.090161+00:00", "symbol": "ETHUSDT", "result": "SKIP_IN_POSITION"}
+{"timestamp": "2026-12-26T05:10:14.860420+00:00", "symbol": "SOLUSDT", "result": "NO_SIGNAL"}

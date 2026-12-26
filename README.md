@@ -17,7 +17,7 @@ Strategy-agnostic paper trading engine powered by GitHub Actions.
 | btc_leadlag_eth | 0 | 0 | -% | $+0 | 0.0% | 📊 1 open |
 | regime_rsi | 188 | 95 | 51% | $+17590 | 6.1% | 🟢 +$17590 |
 
-*Last updated: 2026-12-26 12:40 UTC*
+*Last updated: 2026-12-26 17:56 UTC*
 <!-- LEADERBOARD_END -->
 
 ---
